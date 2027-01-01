@@ -74,7 +74,7 @@ Key visualisations:
 
 **Screenshot:**
 
-![Tourism Overview](screenshots/tourism-overview.png)
+![Tourism Overview](screenshots/tourism overview.png)
 
 ### Page 2 – Monthly Tourism Analysis
 
