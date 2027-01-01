@@ -94,7 +94,7 @@ Users can explore detailed tourist arrival information and compare results for s
 
 **Screenshot:**
 
-![Tourism Drill Down](screenshots/tourism-drill-down.png)
+![Tourism Drill Down](screenshots/tourism_drill_down.png)
 
 ## 7. Key Insights
 
