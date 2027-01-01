@@ -84,7 +84,7 @@ This page helps explore changes in tourist arrivals across different months and 
 
 **Screenshot:**
 
-![Monthly Tourism Analysis](screenshots/monthly-tourism-analysis.png)
+![Monthly Tourism Analysis](screenshots/monthly_tourism_analysis.png)
 
 ### Page 3 – Tourism Drill Down
 
